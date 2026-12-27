@@ -1,0 +1,13 @@
+{
+  "tag": "SENT-II-Dou-Miehe-Crack0_6-bc-Load0_007-R-0_8",
+  "case": "branching",
+  "Lc": 0.6,
+  "Umax": 0.007,
+  "R": -0.8,
+  "nodes": 337423,
+  "gates": {
+    "completed_target": true,
+    "label_consistent": true,
+    "crack_monotonicity_min": 0.0024270255732558033
+  }
+}

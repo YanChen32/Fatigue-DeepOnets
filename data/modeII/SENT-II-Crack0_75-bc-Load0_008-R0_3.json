@@ -1,0 +1,14 @@
+{
+  "tag": "SENT-II-Crack0_75-bc-Load0_008-R0_3",
+  "case": "modeII",
+  "Lc": 0.75,
+  "Umax": 0.008,
+  "R": 0.3,
+  "nodes": 401452,
+  "gates": {
+    "completed_target": true,
+    "label_consistent": true,
+    "crack_monotonicity_min": 0.0,
+    "abar_monotonicity_relative": 9.69095277834141e-06
+  }
+}

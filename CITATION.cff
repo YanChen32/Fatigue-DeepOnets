@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: Please cite the accompanying manuscript and identify the software revision used.
+title: Spatiotemporally Aligned Deep Operator Networks for Phase-Field Fatigue Crack Evolution
+type: software
+license: MIT
+authors:
+- family-names: Chen
+  given-names: Yan
+  email: yanchen@xjtu.edu.cn
+- family-names: Kang
+  given-names: Kai
+- family-names: Pan
+  given-names: Zhouzhou
+- family-names: Huang
+  given-names: Jing
+- family-names: Ying
+  given-names: Penghua
+- family-names: Liu
+  given-names: Yilun
+  email: yilunliu@mail.xjtu.edu.cn
+repository-code: https://github.com/YanChen32/Fatigue-DeepOnets
+keywords:
+- operator learning
+- DeepONet
+- phase-field fracture
+- fatigue crack growth
+- finite elements
+preferred-citation:
+  type: unpublished
+  title: Spatiotemporally Aligned Deep Operator Networks for Phase-Field Fatigue Crack Evolution
+  authors:
+  - family-names: Chen
+    given-names: Yan
+    email: yanchen@xjtu.edu.cn
+  - family-names: Kang
+    given-names: Kai
+  - family-names: Pan
+    given-names: Zhouzhou
+  - family-names: Huang
+    given-names: Jing
+  - family-names: Ying
+    given-names: Penghua
+  - family-names: Liu
+    given-names: Yilun
+    email: yilunliu@mail.xjtu.edu.cn

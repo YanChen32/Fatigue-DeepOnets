@@ -1,0 +1,26 @@
+{
+  "tag": "SENT-I-Crack0_6-Load0_003-R0_1",
+  "case": "modeI",
+  "Lc": 0.6,
+  "Umax": 0.003,
+  "R": 0.1,
+  "nodes": 53603,
+  "gates": {
+    "completed_target": true,
+    "extension_target": 191.0,
+    "reached_extension": 0.33300115154717863,
+    "alpha_monotonicity_min": -4.970584996044636e-06,
+    "crack_monotonicity_min": 0.0,
+    "abar_monotonicity_min": -0.3238525390625,
+    "abar_monotonicity_relative": -0.0006827527907970689,
+    "abar_monotonicity_in_ring": 1.1130440332443734e-05,
+    "gate_ring": 0.004,
+    "abar_extrapolation": {
+      "nodes": 12,
+      "fraction": 0.0001585732141857732,
+      "worst": -33.16239547729492,
+      "peak": 474.3335266113281
+    },
+    "nonconverged_cycles": []
+  }
+}
